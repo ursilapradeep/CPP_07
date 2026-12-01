@@ -17,8 +17,7 @@ class Array
             _array = new T[_size]();
         }
 
-        Array(const Array &other)
-         :_size(other._size)
+        Array(const Array &other) : _size(other._size)
         {
             _array = new T[_size];
             for (std::size_t i = 0; i < _size; i ++)
@@ -26,7 +25,6 @@ class Array
                 _array[i] = other._array[i];
             }
         }
-
         Array &operator=(const Array &other)
         {
             if (this != &other)

@@ -45,7 +45,7 @@ int main(int, char**)
     }
     catch(const std::exception& e)
     {
-        std::cout << "Exception caught: " << e.what() << std::endl;
+        std::cerr << e.what() << '\n';
     }
     try
     {
@@ -53,7 +53,7 @@ int main(int, char**)
     }
     catch(const std::exception& e)
     {
-        std::cout << "Exception caught: " << e.what() << std::endl;
+        std::cerr << e.what() << '\n';
     }
 
     for (int i = 0; i < MAX_VAL; i++)
@@ -62,7 +62,7 @@ int main(int, char**)
     }
     delete [] mirror;//
 
-    std::cout << "\n Assignation operator test" << std::endl;
+    std::cout << "Assignation operator test" << std::endl;
 
     Array<int>a(5);
 
@@ -87,7 +87,7 @@ int main(int, char**)
     {
         std::cout << "Assignation operator failed!" << std::endl;
     }
-    std::cout << "\n Copy constructor test" << std::endl;   
+    std::cout << "Copy constructor test" << std::endl;   
 
     Array<int> original(3);
 
@@ -106,7 +106,7 @@ int main(int, char**)
     else
         std::cout << "Copy constructor failed!" << std::endl;
 
-    std::cout << "\n Size test" << std::endl;
+    std::cout << "Size test" << std::endl;
 
     std::cout << "numbers.size() = " << numbers.size() << std::endl;
     std::cout << "a.size() = " << a.size() << std::endl;
