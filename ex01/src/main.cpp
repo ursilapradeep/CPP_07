@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.cpp                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: uvadakku <uvadakku@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/26 11:47:27 by uvadakku          #+#    #+#             */
+/*   Updated: 2026/11/27 17:54:24 by uvadakku         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "iter.hpp"
 #include <iostream>
 
@@ -40,13 +52,13 @@ int main()
     iter(arr_long, length_long, print_element<long>);
     std::cout << std::endl;
 
+    std::cout << "long array with long_test_const: ";
+    iter(arr_long, length_long, long_test_const);
+    std::cout << std::endl;
+    
     std::cout << "long array with long_test (non-const): ";
     iter(arr_long, length_long, long_test_non_const);
     iter(arr_long, length_long, print_element<long>);
-    std::cout << std::endl;
-
-    std::cout << "long array with long_test_const: ";
-    iter(arr_long, length_long, long_test_const);
     std::cout << std::endl;
 
     return 0;

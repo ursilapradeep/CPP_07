@@ -7,7 +7,7 @@ NAME = ex00
 SRC_DIR = src
 OBJ_DIR = objs
 
-SRCS = main.cpp 
+SRCS = main.cpp
 
 OBJS = $(addprefix $(OBJ_DIR)/, $(SRCS:.cpp=.o))
 
