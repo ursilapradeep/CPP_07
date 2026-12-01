@@ -41,7 +41,7 @@ int main(int, char**)
     }
     try
     {
-        numbers[-2] = 0;
+        numbers[-3] = 0;
     }
     catch(const std::exception& e)
     {
@@ -111,7 +111,6 @@ int main(int, char**)
     std::cout << "numbers.size() = " << numbers.size() << std::endl;
     std::cout << "a.size() = " << a.size() << std::endl;
     std::cout << "empty.size() = " << empty.size() << std::endl;
-    std::cout << "All tests passed!" << std::endl;
     return 0;
 }
 

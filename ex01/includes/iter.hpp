@@ -6,7 +6,7 @@
 /*   By: uvadakku <uvadakku@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:48:10 by uvadakku          #+#    #+#             */
-/*   Updated: 2026/11/16 17:08:12 by uvadakku         ###   ########.fr       */
+/*   Updated: 2026/11/27 17:55:35 by uvadakku         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,9 +23,9 @@ void print_element(const T& element)
 }
 
 template <typename T>
-void iter(T *array, std::size_t length, void (*func)(T &))
+void iter(const T *array, std::size_t length, void (*func)(const T &))
 {
-	// std::cout << "\nTemplate non-const called" << std::endl;
+	// std::cout << "\nTemplate const called" << std::endl;
 	for (size_t i = 0; i < length; ++i)
 	{
 		func(array[i]);
@@ -33,9 +33,9 @@ void iter(T *array, std::size_t length, void (*func)(T &))
 }
 
 template <typename T>
-void iter(const T *array, std::size_t length, void (*func)(const T &))
+void iter(T *array, std::size_t length, void (*func)(T &))
 {
-	// std::cout << "\nTemplate const called" << std::endl;
+	// std::cout << "\nTemplate non-const called" << std::endl;
 	for (size_t i = 0; i < length; ++i)
 	{
 		func(array[i]);
